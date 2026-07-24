@@ -1,0 +1,23 @@
+# Normalize line endings to LF on commit
+* text=auto eol=lf
+
+# Force LF for scripts and config files
+*.py text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.lock text eol=lf
+
+# Binary files – no conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.apk binary
