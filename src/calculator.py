@@ -170,5 +170,5 @@ def main(page: ft.Page):
     # add application's root control to the page
     page.add(calc)
 
-
-ft.run(main)
+if __name__ == "__main__":
+    ft.run(main)
